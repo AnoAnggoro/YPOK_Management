@@ -1,0 +1,9 @@
+# Kredensial & konfigurasi khusus mesin - jangan pernah masuk repo
+config/config.local.php
+
+# Sisa file sementara Claude Code
+tmpclaude-*-cwd
+
+# Berkas unggahan pengguna
+uploads/*
+!uploads/.gitkeep
